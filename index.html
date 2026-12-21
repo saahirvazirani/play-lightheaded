@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'self'; connect-src 'self'">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lightward | A learning adventure</title>
+    <meta
+      name="description"
+      content="Explore the Lantern Isles and use your own study questions to power turn-based battles."
+    />
+    <link rel="icon" href="/play-lightward/star.svg" />
+    <script type="module" crossorigin src="/play-lightward/assets/index-B5qVETwP.js"></script>
+    <link rel="modulepreload" crossorigin href="/play-lightward/assets/index-VKZ0TEg_.js">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/index-CPtC8Kdt.css">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/index-CAKA6Ajs.css">
+  </head>
+  <body>
+    <header>
+      <div class="rail">
+        <a class="logo" href="./"><img src="/play-lightward/star.svg" alt="" />Lightward</a>
+        <nav>
+          <a href="#game">The game</a><a href="#mission">Mission</a
+          ><a href="#team">Team</a><a href="#privacy">Privacy</a>
+        </nav>
+        <button id="account" disabled>Sign in</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="rail">
+          <div class="pitch">
+            <span class="kicker">THE LANTERN ISLES</span>
+            <h1>Turn your notes<br />into an <em>adventure.</em></h1>
+            <p>
+              Recruit companions, battle legends and bring light back to the
+              islands. Every answer powers your next move.
+            </p>
+            <div class="row">
+              <a class="gold launch" href="./play.html"
+                >Play now <span>→</span></a
+              ><button id="join">Create account</button>
+            </div>
+            <small id="detail"
+              >Play as a guest or sign in to save your journey.</small
+            >
+          </div>
+          <img
+            class="pip"
+            src="/play-lightward/otter.png"
+            alt="Pip sailing toward the Lantern Isles"
+          />
+        </div>
+      </section>
+      <section id="game" class="rail section">
+        <span class="kicker">HOW TO PLAY</span>
+        <h2>One adventure, any subject</h2>
+        <div class="cards">
+          <article>
+            <img
+              src="/play-lightward/assets/exploration--VJHQNoz.png"
+              alt="The town of Lantern Port"
+            />
+            <h3>Explore the islands</h3>
+            <p>
+              Walk through towns, talk to guides and uncover secret rooms. Your
+              choices change how each region’s story ends.
+            </p>
+          </article>
+          <article>
+            <img
+              src="/play-lightward/assets/thorn-regent-DIZvtVDu.png"
+              alt="A study question during a boss encounter"
+            />
+            <h3>Bring your own material</h3>
+            <p>
+              Start with Math or Spanish. Add your notes, exams or lecture
+              folders and review your questions before playing.
+            </p>
+          </article>
+          <article>
+            <img
+              src="/play-lightward/assets/elemental-battle-BQ1cWsKU.png"
+              alt="Elemental abilities and attack choices"
+            />
+            <h3>Choose your move</h3>
+            <p>
+              Earn light, exploit a weakness or shield a friend. Train seven
+              companions, craft gear and climb the Endless Spire.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="about">
+        <div class="rail duo">
+          <div id="mission">
+            <span class="kicker">OUR MISSION</span>
+            <h2>Make practice worth coming back to.</h2>
+            <p>
+              Lightward gives learners a world they can keep exploring as their
+              interests change. Switch subjects without losing your crew. Each
+              subject keeps its own difficulty and review schedule.
+            </p>
+          </div>
+          <div id="team">
+            <span class="kicker">THE TEAM</span>
+            <h2>Saahir Vazirani</h2>
+            <p>Creator of Lightward</p>
+            <p>
+              Saahir created Lightward so players can turn the material they
+              already study into a single ongoing adventure, from a first math
+              lesson to a university exam.
+            </p>
+            <a class="gold launch" href="./play.html">Enter the game →</a>
+          </div>
+        </div>
+      </section>
+      <section id="privacy" class="rail section">
+        <span class="kicker">YOUR DATA</span>
+        <h2>Privacy policy</h2>
+        <p>Play as a guest at any age. Your game saves in this browser. Use a nickname and keep names, school records and private details out of study material. Children should ask a trusted adult before choosing files.</p>
+        <details open>
+          <summary>Your guest save</summary>
+          <p>Progress, settings, review schedules, answers, custom questions, instructions and source excerpts stay in browser storage until erased or cleared by the browser. People using this browser profile can see them. Download a private copy for your records or delete the guest save below.</p>
+          <div class="row"><button id="exportGuest">Download guest data</button><button id="eraseGuest" class="danger">Erase guest data</button></div>
+          <p role="status" id="dataStatus"></p>
+        </details>
+        <details>
+          <summary>Study materials and accounts</summary>
+          <p>The public game reads files on your device. It does not upload original files. Review questions before saving them. Read-aloud uses local voices. AI transcription and generation require a separate installation on your own computer.</p>
+          <p>Where available, adult account holders can choose Google or Apple sign-in through Supabase. The provider handles sign-in. Supabase receives your identity and any supplied email, stores your account save, and issues a browser session. Imported questions, excerpts and learning history in that save sync to the cloud. Copying an existing guest save requires a separate choice. Children should stay in guest mode.</p>
+          <p>On a private local installation, username accounts store a nickname, salted password hash and save on that computer. The local session cookie lasts seven days. Sign out on shared devices.</p>
+        </details>
+        <details>
+          <summary>Hosting, retention and contact</summary>
+          <p>Lightward has no ads, analytics or public profiles. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" rel="noreferrer">GitHub Pages</a> logs IP addresses for security. Hosting and sign-in services control their own operational logs and backup retention.</p>
+          <p>Use Subjects to remove a study set. Account saves remain until you delete the account under My account. This leaves guest data, downloads and your Google or Apple account intact. For privacy, access or deletion questions, use the email link on <a href="https://saahirvazirani.github.io/" rel="noreferrer">Saahir Vazirani’s contact page</a>. Never send passwords or study files.</p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <div class="rail">
+        <a class="logo" href="./"><img src="/play-lightward/star.svg" alt="" />Lightward</a
+        ><a href="#privacy">Privacy policy</a
+        ><a class="launch" href="./play.html">Play now →</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="heading">
+      <button class="close" aria-label="Close">×</button>
+      <div id="panel"></div>
+    </dialog>
+  </body>
+</html>

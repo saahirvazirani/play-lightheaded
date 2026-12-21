@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'self'; connect-src 'self'">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lightward • A learning adventure</title>
+    <link rel="icon" href="/play-lightward/star.svg" />
+    <script type="module" crossorigin src="/play-lightward/assets/play-Y5YZut_l.js"></script>
+    <link rel="modulepreload" crossorigin href="/play-lightward/assets/index-VKZ0TEg_.js">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/index-CPtC8Kdt.css">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/play-B7GU531a.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a id="home" href="./" class="brand"
+          ><img src="/play-lightward/star.svg" alt="" />Lightward</a
+        >
+        <nav aria-label="Game">
+          <button data-do="play" class="active">
+            <i data-i="map"></i>World</button
+          ><button data-do="quests"><i data-i="quests"></i>Quests</button
+          ><button data-do="crew"><i data-i="paw"></i>Crew</button
+          ><button data-do="library"><i data-i="books"></i>Subjects</button>
+        </nav>
+        <div class="account">
+          <button data-do="harbor" id="rank"></button
+          ><button data-do="settings" aria-label="Settings">
+            <i data-i="settings"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="world" aria-label="The Lantern Isles"></section>
+      <section id="duel" aria-label="Battle"></section>
+      <section id="sea" aria-label="Voyage">
+        <div id="hud"></div>
+        <div id="trail" aria-hidden="true"></div>
+        <div id="ship">
+          <img src="/play-lightward/otter.png" alt="Pip the otter on a sailboat" />
+        </div>
+        <div id="location"></div>
+      </section>
+      <section id="board" aria-label="Play"></section>
+      <footer>
+        <button data-do="how"><i data-i="help"></i>How to play</button
+        ><button data-do="tour">Tutorial</button
+        ><a id="manage" href="./#account">Account</a
+        ><span id="saved" role="status"></span>
+      </footer>
+    </main>
+    <dialog aria-labelledby="title"></dialog>
+  </body>
+</html>
