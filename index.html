@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'self'; connect-src 'self'">
+  <head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'self'; connect-src 'self' https://exavzqsyurirlvmfiqgs.supabase.co">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Lightward | A learning adventure</title>
@@ -9,8 +9,8 @@
       content="Explore the Lantern Isles and use your own study questions to power turn-based battles."
     />
     <link rel="icon" href="/play-lightward/star.svg" />
-    <script type="module" crossorigin src="/play-lightward/assets/index-B5qVETwP.js"></script>
-    <link rel="modulepreload" crossorigin href="/play-lightward/assets/index-VKZ0TEg_.js">
+    <script type="module" crossorigin src="/play-lightward/assets/index-Crs51Iyz.js"></script>
+    <link rel="modulepreload" crossorigin href="/play-lightward/assets/index-Bz1gm4Pk.js">
     <link rel="stylesheet" crossorigin href="/play-lightward/assets/index-CPtC8Kdt.css">
     <link rel="stylesheet" crossorigin href="/play-lightward/assets/index-CAKA6Ajs.css">
   </head>
@@ -117,23 +117,71 @@
       <section id="privacy" class="rail section">
         <span class="kicker">YOUR DATA</span>
         <h2>Privacy policy</h2>
-        <p>Play as a guest at any age. Your game saves in this browser. Use a nickname and keep names, school records and private details out of study material. Children should ask a trusted adult before choosing files.</p>
+        <p>
+          Play as a guest at any age. Your game saves in this browser. Use a
+          nickname and keep names, school records and private details out of
+          study material. Children should ask a trusted adult before choosing
+          files.
+        </p>
         <details open>
           <summary>Your guest save</summary>
-          <p>Progress, settings, review schedules, answers, custom questions, instructions and source excerpts stay in browser storage until erased or cleared by the browser. People using this browser profile can see them. Download a private copy for your records or delete the guest save below.</p>
-          <div class="row"><button id="exportGuest">Download guest data</button><button id="eraseGuest" class="danger">Erase guest data</button></div>
+          <p>
+            Progress, settings, review schedules, answers, custom questions,
+            instructions and source excerpts stay in browser storage until
+            erased or cleared by the browser. People using this browser profile
+            can see them. Download a private copy for your records or delete the
+            guest save below.
+          </p>
+          <div class="row">
+            <button id="exportGuest">Download guest data</button
+            ><button id="eraseGuest" class="danger">Erase guest data</button>
+          </div>
           <p role="status" id="dataStatus"></p>
         </details>
         <details>
           <summary>Study materials and accounts</summary>
-          <p>The public game reads files on your device. It does not upload original files. Review questions before saving them. Read-aloud uses local voices. AI transcription and generation require a separate installation on your own computer.</p>
-          <p>Where available, adult account holders can choose Google or Apple sign-in through Supabase. The provider handles sign-in. Supabase receives your identity and any supplied email, stores your account save, and issues a browser session. Imported questions, excerpts and learning history in that save sync to the cloud. Copying an existing guest save requires a separate choice. Children should stay in guest mode.</p>
-          <p>On a private local installation, username accounts store a nickname, salted password hash and save on that computer. The local session cookie lasts seven days. Sign out on shared devices.</p>
+          <p>
+            The public game reads files on your device. It does not upload
+            original files. Review questions before saving them. Read-aloud uses
+            local voices. AI transcription and generation require a separate
+            installation on your own computer.
+          </p>
+          <p>
+            Where available, adult account holders can choose Google or Apple
+            sign-in through Supabase. The provider handles sign-in. Supabase
+            receives your identity and any supplied email, stores your account
+            save, and issues a browser session. Imported questions, excerpts and
+            learning history in that save sync to the cloud. Copying an existing
+            guest save requires a separate choice. Children should stay in guest
+            mode.
+          </p>
+          <p>
+            On a private local installation, username accounts store a nickname,
+            salted password hash and save on that computer. The local session
+            cookie lasts seven days. Sign out on shared devices.
+          </p>
         </details>
         <details>
           <summary>Hosting, retention and contact</summary>
-          <p>Lightward has no ads, analytics or public profiles. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" rel="noreferrer">GitHub Pages</a> logs IP addresses for security. Hosting and sign-in services control their own operational logs and backup retention.</p>
-          <p>Use Subjects to remove a study set. Account saves remain until you delete the account under My account. This leaves guest data, downloads and your Google or Apple account intact. For privacy, access or deletion questions, use the email link on <a href="https://saahirvazirani.github.io/" rel="noreferrer">Saahir Vazirani’s contact page</a>. Never send passwords or study files.</p>
+          <p>
+            Lightward has no ads, analytics or public profiles.
+            <a
+              href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages"
+              rel="noreferrer"
+              >GitHub Pages</a
+            >
+            logs IP addresses for security. Hosting and sign-in services control
+            their own operational logs and backup retention.
+          </p>
+          <p>
+            Use Subjects to remove a study set. Account saves remain until you
+            delete the account under My account. This leaves guest data,
+            downloads and your Google or Apple account intact. For privacy,
+            access or deletion questions, use the email link on
+            <a href="https://saahirvazirani.github.io/" rel="noreferrer"
+              >Saahir Vazirani’s contact page</a
+            >. Never send passwords or study files.
+          </p>
         </details>
       </section>
     </main>
