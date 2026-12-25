@@ -1,6 +1,6 @@
 {
- "name": "Lightward",
- "short_name": "Lightward",
+ "name": "Lightheaded",
+ "short_name": "Lightheaded",
  "description": "A study game for you and your friends.",
  "start_url": "./play.html",
  "scope": "./",
