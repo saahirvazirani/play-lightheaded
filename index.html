@@ -8,11 +8,22 @@
       name="description"
       content="A free pixel RPG that teaches you your own notes, then lets you use them in battles, alone or with friends."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lightward" />
+    <meta property="og:title" content="Lightward, a study game for you and your friends" />
+    <meta property="og:description" content="It teaches you your own notes, then you use them in battles together. Free, no ads." />
+    <meta property="og:url" content="https://saahirvazirani.github.io/play-lightward/" />
+    <meta property="og:image" content="https://saahirvazirani.github.io/play-lightward/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Four friends studying on a lighthouse balcony at night" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/play-lightward/star.svg" />
-    <script type="module" crossorigin src="/play-lightward/assets/index-lMNodFU4.js"></script>
-    <link rel="modulepreload" crossorigin href="/play-lightward/assets/index-BODEUqlf.js">
-    <link rel="stylesheet" crossorigin href="/play-lightward/assets/index-B3nDCopH.css">
-    <link rel="stylesheet" crossorigin href="/play-lightward/assets/index-BQ30aYSQ.css">
+    <script type="module" crossorigin src="/play-lightward/assets/index-BiVe-EO-.js"></script>
+    <link rel="modulepreload" crossorigin href="/play-lightward/assets/questions-CKJO2vEr.js">
+    <link rel="modulepreload" crossorigin href="/play-lightward/assets/profiles-D79w9xqa.js">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/questions-B3nDCopH.css">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/site-CxHwsrpz.css">
   </head>
   <body>
     <header>
@@ -29,11 +40,11 @@
       <section class="hero">
         <div class="rail">
           <div class="pitch">
-            <h1>A study game that teaches you your own notes</h1>
+            <h1><span>Study with friends.</span> <span>Fight with what you learned.</span></h1>
             <p>
-              Add a chapter, a problem set or a past exam. Lightward teaches you
-              the ideas first, then you use them to explore islands and win
-              battles, alone or with friends.
+              Add your notes from any class. Lightward teaches you the ideas,
+              then you use them to explore islands and win battles, alone or
+              with friends.
             </p>
             <div class="row">
               <a class="gold launch" href="./play.html">Play now</a
@@ -68,11 +79,17 @@
             </p>
           </div>
         </div>
-        <img
-          class="wide"
-          src="/play-lightward/assets/battle-BXbBbRY1.png"
-          alt="A battle on a meadow. A study question waits below the fighters."
-        />
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="/play-lightward/assets/battle-CokAeRqw.png" />
+          <img
+            class="wide"
+            src="/play-lightward/assets/play-CFCpYAKU.webp"
+            width="800"
+            height="653"
+            loading="lazy"
+            alt="A battle in play. The hero answers a study question, then strikes."
+          />
+        </picture>
         <div class="notes">
           <div>
             <h2>Then put it to work</h2>
@@ -95,8 +112,8 @@
       <section class="night">
         <div class="rail section show flip">
           <img
-            src="/play-lightward/assets/siege-C-8EHsgb.png"
-            alt="Four players facing a creature together in a siege"
+            src="/play-lightward/assets/table-MZt57Dh_.png"
+            alt="Four players answering questions around one lamp at the study table"
           />
           <div>
             <h2>Bring a friend from a different class</h2>
@@ -105,13 +122,18 @@
               notes at their own level, so chemistry can battle Spanish.
             </p>
             <p>
+              Need quiet? Sit at the study table and fill one lamp together. Or
+              take turns: each of you explains one idea, then tries the others’.
+            </p>
+            <p>
               Nobody around? A public siege opens every half hour: 25 minutes of
               study, then five at the campfire. Anyone can join partway through.
             </p>
             <p>
               Stuck on a question? Show it to the crew and see how they’d vote.
             </p>
-            <a class="soft" href="./play.html#friends">Play with friends</a>
+            <div class="row"><a class="soft" href="./play.html#friends">Play with friends</a
+              ><a class="plainlink" href="./host.html">Host a study night</a></div>
           </div>
         </div>
       </section>
@@ -177,7 +199,7 @@
         </details>
         <details>
           <summary>Online play</summary>
-          <p><b>Friends rooms</b> are for people with the link, and messages are encrypted between players. Others in the room see your hero’s name and look, your side, how your answers went (alone, with help or missed), your moves, preset reactions and a random ID that keeps your streak together. They see a question only if you choose Ask the crew, and your questions, answers and note excerpts only if you share a deck. Your save remembers your last three rooms and the friends you studied with. If you sign in, these sync with your save.</p>
+          <p><b>Friends rooms</b> are for people with the link, and messages are encrypted between players. Others in the room see your hero’s name and look, your side, how your answers went (alone, with help or missed), your moves, preset reactions and a random ID that keeps your streak together. They see a question only if you choose Ask the crew, and your questions, answers and note excerpts only if you share a deck. In Teach each other they see the one question and answer you pick and the explanation you write. Your save remembers your last three rooms and the friends you studied with. If you sign in, these sync with your save.</p>
           <p><b>Open sieges</b> are open to anyone, so treat them as public. Other players see a made-up name, your hero’s look, how your answers went, your moves, preset reactions and damage totals. Your hero’s name and study material are not sent. There is no chat.</p>
           <p>In the older two-player modes, only share your code privately with a trusted friend. Players who have the code can join. Supabase Realtime receives network and connection information and relays encrypted temporary identifiers and moves. In expeditions your friend sees your in-game location and actions. Questions, answers and progress stay in your own game and sync with your account if signed in. Personal decks, profiles and messages are never shared with the other player. Leaving ends your participation. Use a new code for a new game.</p>
         </details>

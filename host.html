@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'self'; connect-src 'self' https://exavzqsyurirlvmfiqgs.supabase.co wss://exavzqsyurirlvmfiqgs.supabase.co">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Host a study night | Lightward</title>
+    <meta name="description" content="A printable poster and a simple plan for an hour of studying together." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lightward" />
+    <meta property="og:title" content="Host a study night with Lightward" />
+    <meta property="og:description" content="A printable poster and a plan for one hour." />
+    <meta property="og:url" content="https://saahirvazirani.github.io/play-lightward/host.html" />
+    <meta property="og:image" content="https://saahirvazirani.github.io/play-lightward/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Four friends studying on a lighthouse balcony at night" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/play-lightward/star.svg" />
+    <script type="module" crossorigin src="/play-lightward/assets/host-BovPshtw.js"></script>
+    <link rel="modulepreload" crossorigin href="/play-lightward/assets/questions-CKJO2vEr.js">
+    <link rel="modulepreload" crossorigin href="/play-lightward/assets/rooms-eYTwDhKp.js">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/questions-B3nDCopH.css">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/host-2pKoZkny.css">
+    <link rel="stylesheet" crossorigin href="/play-lightward/assets/site-CxHwsrpz.css">
+  </head>
+  <body>
+    <header>
+      <div class="rail">
+        <a class="logo" href="./"><img src="/play-lightward/star.svg" alt="" />Lightward</a>
+        <a class="soft" href="./play.html">Play</a>
+      </div>
+    </header>
+    <main class="rail">
+      <section class="ask">
+        <h1>Host a study night</h1>
+        <p>
+          Fill this in, print it, and put it where people already study. Nothing
+          you type here leaves this page.
+        </p>
+        <form id="form">
+          <label>What<input id="what" maxlength="40" value="Study night" /></label>
+          <label>When<input id="when" maxlength="50" placeholder="Thursday, 7 to 8 pm" /></label>
+          <label>Where<input id="where" maxlength="60" placeholder="Library, second floor tables" /></label>
+          <button class="gold">Print poster</button>
+        </form>
+        <p id="scan"></p>
+        <h2>A plan for one hour</h2>
+        <ol>
+          <li><b>First 10 minutes.</b> Everyone scans the code and adds notes from any class. No notes? Pick a starter subject.</li>
+          <li><b>25 minutes, Study table.</b> One person opens a room under Friends and shows the code. Quiet. Everyone answers from their own notes.</li>
+          <li><b>5 minutes off.</b> Snacks. Phones down.</li>
+          <li><b>10 minutes, Teach each other.</b> Each person picks one idea and explains it to the table.</li>
+          <li><b>10 minutes, Clash.</b> Split into two sides.</li>
+        </ol>
+        <p>A room holds eight. For a bigger group, open one room per table.</p>
+        <h2>For the group chat</h2>
+        <blockquote id="chat"></blockquote>
+        <button id="copy" class="soft">Copy message</button>
+        <p id="copied" role="status"></p>
+      </section>
+      <section id="poster" aria-label="Poster preview">
+        <img class="scene" src="/play-lightward/scenes/crew.webp" alt="Four friends studying on a lighthouse balcony at night" />
+        <div class="words">
+          <h2 id="pWhat"></h2>
+          <p class="big">Bring notes from any class.<br />Bring a friend from a different one.</p>
+          <p id="pWhen"></p>
+          <p id="pWhere"></p>
+        </div>
+        <div class="code">
+          <div id="qr"></div>
+          <p><b id="pScan"></b><br />Free, no ads, no account needed.<br /><span id="pLink"></span></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
