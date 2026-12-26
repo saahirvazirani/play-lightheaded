@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'self'; connect-src 'self' https://exavzqsyurirlvmfiqgs.supabase.co wss://exavzqsyurirlvmfiqgs.supabase.co">
+  <head><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data:; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'self'; connect-src 'self' https://accounts.google.com/gsi/ https://exavzqsyurirlvmfiqgs.supabase.co wss://exavzqsyurirlvmfiqgs.supabase.co; frame-src https://accounts.google.com/gsi/">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Lightheaded | A learning adventure</title>
@@ -19,11 +19,11 @@
     <meta property="og:image:alt" content="Four friends studying on a lighthouse balcony at night" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/play-lightheaded/star.svg" />
-    <script type="module" crossorigin src="/play-lightheaded/assets/index-B7Vj7jUK.js"></script>
+    <script type="module" crossorigin src="/play-lightheaded/assets/index-DT3GRRXQ.js"></script>
     <link rel="modulepreload" crossorigin href="/play-lightheaded/assets/game-C43qiecB.js">
-    <link rel="modulepreload" crossorigin href="/play-lightheaded/assets/profiles-F1u3RDTb.js">
+    <link rel="modulepreload" crossorigin href="/play-lightheaded/assets/profiles-Dr1kzJq5.js">
     <link rel="stylesheet" crossorigin href="/play-lightheaded/assets/game-4zdRkQn6.css">
-    <link rel="stylesheet" crossorigin href="/play-lightheaded/assets/site-CwqDIN99.css">
+    <link rel="stylesheet" crossorigin href="/play-lightheaded/assets/site-AgyE7YgO.css">
   </head>
   <body>
     <header>
@@ -233,7 +233,9 @@
           </p>
           <p>
             Where available, adult account holders can choose Google or Apple
-            sign-in through Supabase. The provider handles sign-in. Supabase
+            sign-in through Supabase. The provider handles sign-in. Google’s
+            button loads from Google only after you tick the adult box, and
+            Google then sees this site’s address. Supabase
             receives your identity and any supplied email, stores your account
             save, and issues a browser session. Imported questions, excerpts and
             learning history in that save sync to the cloud. Copying an existing
